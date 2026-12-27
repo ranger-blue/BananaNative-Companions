@@ -1,0 +1,213 @@
+{
+  "name": "Tears of the Kingdom",
+  "switch_title": "0100F2C0115B6000",
+  "theme": {
+    "paper": "#0f1718",
+    "card": "#1b2829",
+    "ink": "#eaf3ea",
+    "soft": "#9db3aa",
+    "line": "#355048",
+    "accent": "#7fe3c2",
+    "on_accent": "#0a1a16",
+    "mark": "#dcc27a",
+    "on_mark": "#1c1706",
+    "decor": ["seal", "#152221", "#7fe3c2"],
+    "corners": "square"
+  },
+  "pages": [
+    {
+      "tab": "Recipes",
+      "kind": "picker",
+      "columns": 4,
+      "height": 82,
+      "rows": 4,
+      "items": [
+        {
+          "name": "Attack up",
+          "sub": "Level 1 from 3 points, level 2 from 5 points, level 3 from 7 points",
+          "lines": [
+            ["Mighty Porgy", "3"],
+            ["Mighty Carp", "2"],
+            ["Mighty Bananas", "2"],
+            ["Razorclaw Crab", "2"],
+            ["Razorshroom", "2"],
+            ["Bladed Rhino Beetle", "1"],
+            ["Mighty Thistle", "1"]
+          ]
+        },
+        {
+          "name": "Defense up",
+          "sub": "Level 1 from 3 points, level 2 from 5 points, level 3 from 7 points",
+          "lines": [
+            ["Armored Porgy", "3"],
+            ["Armored Carp", "2"],
+            ["Fortified Pumpkin", "2"],
+            ["Ironshell Crab", "2"],
+            ["Ironshroom", "2"],
+            ["Rugged Rhino Beetle", "1"],
+            ["Armoranth", "1"]
+          ]
+        },
+        {
+          "name": "Speed up",
+          "sub": "Level 1 from 3 points, level 2 from 5 points, level 3 from 7 points",
+          "lines": [
+            ["Hot-Footed Frog", "2"],
+            ["Fleet-Lotus Seeds", "2"],
+            ["Swift Violet", "2"],
+            ["Hightail Lizard", "1"],
+            ["Rushroom", "1"],
+            ["Swift Carrot", "1"]
+          ]
+        },
+        {
+          "name": "Stealth",
+          "sub": "Level 1 from 3 points, level 2 from 6 points, level 3 from 9 points",
+          "lines": [
+            ["Silent Princess", "3"],
+            ["Stealthfin Trout", "2"],
+            ["Silent Shroom", "2"],
+            ["Sunset Firefly", "1"],
+            ["Sneaky River Snail", "1"],
+            ["Blue Nightshade", "1"]
+          ]
+        },
+        {
+          "name": "Cold resist",
+          "sub": "Level 1 from 3 points, level 2 from 6 points",
+          "lines": [
+            ["Sizzlefin Trout", "3"],
+            ["Warm Darner", "2"],
+            ["Sunshroom", "2"],
+            ["Spicy Pepper", "1"],
+            ["Warm Safflina", "1"],
+            ["Summerwing Butterfly", "1"]
+          ]
+        },
+        {
+          "name": "Heat resist",
+          "sub": "Level 1 from 3 points, level 2 from 6 points",
+          "lines": [
+            ["Chillfin Trout", "3"],
+            ["Cold Darner", "2"],
+            ["Chillshroom", "2"],
+            ["Hydromelon", "1"],
+            ["Cool Safflina", "1"],
+            ["Winterwing Butterfly", "1"]
+          ]
+        },
+        {
+          "name": "Shock resist",
+          "sub": "Level 1 from 2 points, level 2 from 4 points, level 3 from 6 points",
+          "lines": [
+            ["Voltfin Trout", "3"],
+            ["Electric Darner", "2"],
+            ["Zapshroom", "2"],
+            ["Voltfruit", "1"],
+            ["Electric Safflina", "1"],
+            ["Thunderwing Butterfly", "1"]
+          ]
+        },
+        {
+          "name": "Flame guard",
+          "sub": "Level 1 from 4 points, level 2 from 7 points",
+          "lines": [["Smotherwing Butterfly", "2"], ["Fireproof Lizard", "1"]]
+        },
+        {
+          "name": "Slip resist",
+          "sub": "Level 1 from 3 points, level 2 from 5 points, level 3 from 7 points",
+          "lines": [["Sticky Frog", "2"], ["Sticky Lizard", "1"]]
+        },
+        {
+          "name": "Glow",
+          "sub": "Level 1 from 3 points, level 2 from 5 points, level 3 from 7 points",
+          "lines": [["Deep Firefly", "2"], ["Glowing Cave Fish", "2"], ["Brightcap", "1"]]
+        },
+        {
+          "name": "Gloom repair",
+          "sub": "Mends broken hearts",
+          "lines": [["Sundelion", "Strong"], ["Sun Pumpkin", "Weak"]]
+        },
+        {
+          "name": "Gloom guard",
+          "sub": "One extra level per clump, up to 3",
+          "lines": [["Dark Clump", "1 level"]]
+        },
+        {
+          "name": "Extra hearts",
+          "sub": "Fills every heart and adds more",
+          "lines": [
+            ["Big Hearty Radish", "Best"],
+            ["Hearty Lizard", "Great"],
+            ["Hearty Salmon", "Great"],
+            ["Big Hearty Truffle", "Great"],
+            ["Hearty Radish", "Good"],
+            ["Hearty Bass", "Good"],
+            ["Hearty Truffle", "Small"]
+          ]
+        },
+        {
+          "name": "Stamina",
+          "sub": "Refills the wheel",
+          "lines": [
+            ["Energetic Rhino Beetle", "Best"],
+            ["Staminoka Bass", "Good"],
+            ["Courser Bee Honey", "Some"],
+            ["Bright-Eyed Crab", "Some"],
+            ["Restless Cricket", "Little"],
+            ["Stamella Shroom", "Little"],
+            ["Stambulb", "Little"]
+          ]
+        },
+        {
+          "name": "Extra stamina",
+          "sub": "Fills the wheel and adds more",
+          "lines": [["Endura Carrot", "Best"], ["Tireless Frog", "Good"], ["Endura Shroom", "Small"]]
+        },
+        {
+          "name": "Weather attack",
+          "sub": "Stronger hits in that weather",
+          "lines": [["Fire Fruit", "Hot"], ["Ice Fruit", "Cold"], ["Shock Fruit", "Storm"]]
+        }
+      ]
+    },
+    {
+      "tab": "Cooking",
+      "kind": "cards",
+      "columns": [
+        [
+          {
+            "title": "Get the effect you want",
+            "lines": [
+              "Cook with up to five ingredients.",
+              "Add the points shown under Recipes.",
+              "Two different effects cancel out.",
+              "Plain meat and fruit only add hearts."
+            ]
+          },
+          {
+            "title": "Elixirs",
+            "lines": ["Insects, frogs and lizards need", "a monster part instead of food."]
+          }
+        ],
+        [
+          {
+            "title": "Chance of a critical cook",
+            "lines": [
+              ["1 kind of ingredient", "5%"],
+              ["2 kinds", "10%"],
+              ["3 kinds", "15%"],
+              ["4 kinds", "20%"],
+              ["5 kinds", "25%"]
+            ]
+          },
+          {
+            "title": "A critical cook adds one bonus",
+            "lines": ["More hearts, five more minutes", "or one more level."]
+          }
+        ]
+      ]
+    },
+    {"tab": "Minimap", "kind": "lens", "tiles": [["Around you", [151, 118, 937, 922], [1572, 762, 308, 288]]]}
+  ]
+}

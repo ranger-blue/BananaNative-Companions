@@ -1,0 +1,77 @@
+{
+  "name": "New Horizons",
+  "switch_title": "01006F8002326000",
+  "theme": {
+    "paper": "#a9dcc6",
+    "card": "#fdf8e4",
+    "ink": "#6f5a4b",
+    "soft": "#9a8570",
+    "line": "#e6dcbc",
+    "accent": "#f6c95c",
+    "on_accent": "#6f5a4b",
+    "mark": "#4fb795",
+    "on_mark": "#ffffff",
+    "decor": ["dots", "#9bd2ba", "#b9e6d3"],
+    "value": "#2f8f70",
+    "on_paper": "#4c6f60"
+  },
+  "pages": [
+    {
+      "tab": "Today",
+      "kind": "checklist",
+      "unit": "finds left today",
+      "done": "Your island is all done for today",
+      "rows": [
+        ["Fossils", "Dig at the star marks. 6 after a skipped day", 4, 1],
+        ["Rocks", "Up to 8 items each. One gives bells", 6, 1],
+        ["Wasp nests", "Hold a net and shake trees", 5, 1],
+        ["Furniture", "Shake trees", 2, 1],
+        ["Crafting villagers", "Morning, afternoon and evening. Each teaches a recipe", 3, 1],
+        ["Glowing spot", "Bury 10,000 bells there for a money tree", 1, 1],
+        ["Message bottle", "On the beach", 1, 1],
+        ["Nook Stop", "Up to 300 miles a day", 1, 1]
+      ]
+    },
+    {
+      "tab": "Opening hours",
+      "kind": "cards",
+      "columns": [
+        [
+          {
+            "title": "Shops",
+            "lines": [["Nook’s Cranny", "8 AM to 10 PM"], ["Able Sisters", "9 AM to 9 PM"]],
+            "side": 270
+          },
+          {
+            "title": "Nook’s Cranny by ordinance",
+            "lines": [["Early Bird", "7 AM to 10 PM"], ["Night Owl", "8 AM to 11 PM"]],
+            "side": 270
+          },
+          {"title": "New day", "lines": ["Fossils, rocks and trees return at 5 AM."]}
+        ],
+        [
+          {
+            "title": "Weekly visitors",
+            "lines": [["Daisy Mae", "Sun 5 AM to noon"], ["K.K. Slider", "Sat 6 PM to midnight"]],
+            "side": 310
+          },
+          {
+            "title": "Turnips",
+            "lines": [
+              ["Buy", "Sunday morning"],
+              ["Prices change", "At noon"],
+              ["Closed for sales", "Sundays"],
+              ["Spoil", "Next Sunday 5 AM"]
+            ],
+            "side": 270
+          }
+        ]
+      ]
+    },
+    {
+      "tab": "Island map",
+      "kind": "lens",
+      "tiles": [["Around you", [42, 118, 1156, 922], [1478, 738, 424, 320]]]
+    }
+  ]
+}

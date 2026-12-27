@@ -1,0 +1,219 @@
+{
+  "version":"1.6.2",
+  "name": "Mario Kart World",
+  "theme": {
+    "paper": "#0c2c63",
+    "card": "#1b4690",
+    "ink": "#ffffff",
+    "soft": "#b9cdf2",
+    "line": "#3a66b4",
+    "accent": "#ffd343",
+    "on_accent": "#14264d",
+    "mark": "#ff6b3d",
+    "on_mark": "#ffffff",
+    "decor": ["checker", "#103673", "#103673"],
+    "value": "#ffd343",
+    "on_paper": "#ffffff"
+  },
+  "pages": [
+    {
+      "tab": "Knockout Tour",
+      "kind": "picker",
+      "columns": 4,
+      "height": 78,
+      "rows": 6,
+      "mark": "Won",
+      "done": "Every rally won",
+      "totals": [["rallies left", 1]],
+      "items": [
+        {
+          "name": "Golden",
+          "title": "Golden Rally",
+          "sub": "Places you need at each checkpoint",
+          "lines": [
+            ["Desert Hills", "24 start"],
+            ["Mario Bros. Circuit", "Top 20"],
+            ["Choco Mountain", "Top 16"],
+            ["Moo Moo Meadows", "Top 12"],
+            ["Mario Circuit", "Top 8"],
+            ["Acorn Heights", "Top 4"]
+          ]
+        },
+        {
+          "name": "Ice",
+          "title": "Ice Rally",
+          "sub": "Places you need at each checkpoint",
+          "lines": [
+            ["Sky-High Sundae", "24 start"],
+            ["Starview Peak", "Top 20"],
+            ["Dandelion Depths", "Top 16"],
+            ["Cheep Cheep Falls", "Top 12"],
+            ["Peach Stadium", "Top 8"],
+            ["Crown City", "Top 4"]
+          ]
+        },
+        {
+          "name": "Moon",
+          "title": "Moon Rally",
+          "sub": "Places you need at each checkpoint",
+          "lines": [
+            ["Bowser’s Castle", "24 start"],
+            ["Toad’s Factory", "Top 20"],
+            ["Moo Moo Meadows", "Top 16"],
+            ["Dandelion Depths", "Top 12"],
+            ["Cheep Cheep Falls", "Top 8"],
+            ["Faraway Oasis", "Top 4"]
+          ]
+        },
+        {
+          "name": "Spiny",
+          "title": "Spiny Rally",
+          "sub": "Places you need at each checkpoint",
+          "lines": [
+            ["Boo Cinema", "24 start"],
+            ["Starview Peak", "Top 20"],
+            ["DK Pass", "Top 16"],
+            ["Salty Salty Speedway", "Top 12"],
+            ["Peach Beach", "Top 8"],
+            ["Wario Shipyard", "Top 4"]
+          ]
+        },
+        {
+          "name": "Cherry",
+          "title": "Cherry Rally",
+          "sub": "Places you need at each checkpoint",
+          "lines": [
+            ["Peach Beach", "24 start"],
+            ["Dino Dino Jungle", "Top 20"],
+            ["Koopa Troopa Beach", "Top 16"],
+            ["DK Spaceport", "Top 12"],
+            ["Whistlestop Summit", "Top 8"],
+            ["Desert Hills", "Top 4"]
+          ]
+        },
+        {
+          "name": "Acorn",
+          "title": "Acorn Rally",
+          "sub": "Places you need at each checkpoint",
+          "lines": [
+            ["Toad’s Factory", "24 start"],
+            ["Wario Stadium", "Top 20"],
+            ["Choco Mountain", "Top 16"],
+            ["Peach Stadium", "Top 12"],
+            ["Cheep Cheep Falls", "Top 8"],
+            ["DK Pass", "Top 4"]
+          ]
+        },
+        {
+          "name": "Cloud",
+          "title": "Cloud Rally",
+          "sub": "Places you need at each checkpoint",
+          "lines": [
+            ["Airship Fortress", "24 start"],
+            ["Shy Guy Bazaar", "Top 20"],
+            ["Mario Bros. Circuit", "Top 16"],
+            ["Crown City", "Top 12"],
+            ["Faraway Oasis", "Top 8"],
+            ["Great ? Block Ruins", "Top 4"]
+          ]
+        },
+        {
+          "name": "Heart",
+          "title": "Heart Rally",
+          "sub": "Places you need at each checkpoint",
+          "lines": [
+            ["Shy Guy Bazaar", "24 start"],
+            ["Airship Fortress", "Top 20"],
+            ["Dry Bones Burnout", "Top 16"],
+            ["Mario Circuit", "Top 12"],
+            ["Moo Moo Meadows", "Top 8"],
+            ["Peach Stadium", "Top 4"]
+          ]
+        },
+        {
+          "name": "Drill",
+          "title": "Drill Rally",
+          "sub": "Places you need at each checkpoint",
+          "lines": [
+            ["Wario Shipyard", "24 start"],
+            ["DK Pass", "Top 20"],
+            ["Dandelion Depths", "Top 16"],
+            ["Mario Circuit", "Top 12"],
+            ["Dry Bones Burnout", "Top 8"],
+            ["Bowser’s Castle", "Top 4"]
+          ]
+        },
+        {
+          "name": "Boomerang",
+          "title": "Boomerang Rally",
+          "sub": "Places you need at each checkpoint",
+          "lines": [
+            ["Salty Salty Speedway", "24 start"],
+            ["Cheep Cheep Falls", "Top 20"],
+            ["Moo Moo Meadows", "Top 16"],
+            ["Choco Mountain", "Top 12"],
+            ["Mario Bros. Circuit", "Top 8"],
+            ["Whistlestop Summit", "Top 4"]
+          ]
+        },
+        {
+          "name": "Propeller",
+          "title": "Propeller Rally",
+          "sub": "Places you need at each checkpoint",
+          "lines": [
+            ["Acorn Heights", "24 start"],
+            ["Boo Cinema", "Top 20"],
+            ["Dandelion Depths", "Top 16"],
+            ["Moo Moo Meadows", "Top 12"],
+            ["Toad’s Factory", "Top 8"],
+            ["Airship Fortress", "Top 4"]
+          ]
+        },
+        {
+          "name": "Turnip",
+          "title": "Turnip Rally",
+          "sub": "Places you need at each checkpoint",
+          "lines": [
+            ["DK Pass", "24 start"],
+            ["Cheep Cheep Falls", "Top 20"],
+            ["Peach Stadium", "Top 16"],
+            ["Choco Mountain", "Top 12"],
+            ["Wario Stadium", "Top 8"],
+            ["Shy Guy Bazaar", "Top 4"]
+          ]
+        },
+        {
+          "name": "Feather",
+          "title": "Feather Rally",
+          "sub": "Places you need at each checkpoint",
+          "lines": [
+            ["Mario Bros. Circuit", "24 start"],
+            ["Wario Stadium", "Top 20"],
+            ["Toad’s Factory", "Top 16"],
+            ["Mario Circuit", "Top 12"],
+            ["Acorn Heights", "Top 8"],
+            ["Boo Cinema", "Top 4"]
+          ]
+        },
+        {
+          "name": "Lucky Cat",
+          "title": "Lucky Cat Rally",
+          "sub": "Places you need at each checkpoint",
+          "lines": [
+            ["Great ? Block Ruins", "24 start"],
+            ["Salty Salty Speedway", "Top 20"],
+            ["Cheep Cheep Falls", "Top 16"],
+            ["Dandelion Depths", "Top 12"],
+            ["Starview Peak", "Top 8"],
+            ["Sky-High Sundae", "Top 4"]
+          ]
+        }
+      ]
+    },
+    {
+      "tab": "Track map",
+      "kind": "lens",
+      "tiles": [["Course map", [150, 118, 940, 922], [1390, 320, 520, 485]]]
+    }
+  ]
+}

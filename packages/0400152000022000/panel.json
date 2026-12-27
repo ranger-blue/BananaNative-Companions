@@ -1,0 +1,217 @@
+{
+  "name": "Mario Kart 8 Deluxe",
+  "switch_title": "0100152000022000",
+  "version": "2.1.1",
+  "theme": {
+    "paper": "#2f6fd6",
+    "card": "#ffffff",
+    "ink": "#16305f",
+    "soft": "#5d7196",
+    "line": "#d3deef",
+    "accent": "#ffd21f",
+    "on_accent": "#16305f",
+    "mark": "#e6392f",
+    "on_mark": "#ffffff",
+    "decor": ["checker", "#2863c6", "#2863c6"],
+    "value": "#d92f25",
+    "on_paper": "#ffffff"
+  },
+  "pages": [
+    {
+      "tab": "Cups",
+      "kind": "picker",
+      "columns": 4,
+      "height": 68,
+      "items": [
+        {
+          "name": "Mushroom",
+          "title": "Mushroom Cup",
+          "sub": "Base game",
+          "lines": ["Mario Kart Stadium", "Water Park", "Sweet Sweet Canyon", "Thwomp Ruins"]
+        },
+        {
+          "name": "Flower",
+          "title": "Flower Cup",
+          "sub": "Base game",
+          "lines": ["Mario Circuit", "Toad Harbor", "Twisted Mansion", "Shy Guy Falls"]
+        },
+        {
+          "name": "Star",
+          "title": "Star Cup",
+          "sub": "Base game",
+          "lines": ["Sunshine Airport", "Dolphin Shoals", "Electrodrome", "Mount Wario"]
+        },
+        {
+          "name": "Special",
+          "title": "Special Cup",
+          "sub": "Base game",
+          "lines": ["Cloudtop Cruise", "Bone-Dry Dunes", "Bowser’s Castle", "Rainbow Road"]
+        },
+        {
+          "name": "Shell",
+          "title": "Shell Cup",
+          "sub": "Base game",
+          "lines": ["Wii Moo Moo Meadows", "GBA Mario Circuit", "DS Cheep Cheep Beach", "N64 Toad’s Turnpike"]
+        },
+        {
+          "name": "Banana",
+          "title": "Banana Cup",
+          "sub": "Base game",
+          "lines": ["GCN Dry Dry Desert", "SNES Donut Plains 3", "N64 Royal Raceway", "3DS DK Jungle"]
+        },
+        {
+          "name": "Leaf",
+          "title": "Leaf Cup",
+          "sub": "Base game",
+          "lines": ["DS Wario Stadium", "GCN Sherbet Land", "3DS Music Park", "N64 Yoshi Valley"]
+        },
+        {
+          "name": "Lightning",
+          "title": "Lightning Cup",
+          "sub": "Base game",
+          "lines": ["DS Tick-Tock Clock", "3DS Piranha Plant Slide", "Wii Grumble Volcano", "N64 Rainbow Road"]
+        },
+        {
+          "name": "Egg",
+          "title": "Egg Cup",
+          "sub": "Base game",
+          "lines": ["GCN Yoshi Circuit", "Excitebike Arena", "Dragon Driftway", "Mute City"]
+        },
+        {
+          "name": "Triforce",
+          "title": "Triforce Cup",
+          "sub": "Base game",
+          "lines": ["Wii Wario’s Gold Mine", "SNES Rainbow Road", "Ice Ice Outpost", "Hyrule Circuit"]
+        },
+        {
+          "name": "Crossing",
+          "title": "Crossing Cup",
+          "sub": "Base game",
+          "lines": ["GCN Baby Park", "GBA Cheese Land", "Wild Woods", "Animal Crossing"]
+        },
+        {
+          "name": "Bell",
+          "title": "Bell Cup",
+          "sub": "Base game",
+          "lines": ["3DS Neo Bowser City", "GBA Ribbon Road", "Super Bell Subway", "Big Blue"]
+        },
+        {
+          "name": "Golden Dash",
+          "title": "Golden Dash Cup",
+          "sub": "Booster Course Pass",
+          "lines": ["Tour Paris Promenade", "3DS Toad Circuit", "N64 Choco Mountain", "Wii Coconut Mall"]
+        },
+        {
+          "name": "Lucky Cat",
+          "title": "Lucky Cat Cup",
+          "sub": "Booster Course Pass",
+          "lines": ["Tour Tokyo Blur", "DS Shroom Ridge", "GBA Sky Garden", "Ninja Hideaway"]
+        },
+        {
+          "name": "Turnip",
+          "title": "Turnip Cup",
+          "sub": "Booster Course Pass",
+          "lines": ["Tour New York Minute", "SNES Mario Circuit 3", "N64 Kalimari Desert", "DS Waluigi Pinball"]
+        },
+        {
+          "name": "Propeller",
+          "title": "Propeller Cup",
+          "sub": "Booster Course Pass",
+          "lines": ["Tour Sydney Sprint", "GBA Snow Land", "Wii Mushroom Gorge", "Sky-High Sundae"]
+        },
+        {
+          "name": "Rock",
+          "title": "Rock Cup",
+          "sub": "Booster Course Pass",
+          "lines": ["Tour London Loop", "GBA Boo Lake", "3DS Rock Rock Mountain", "Wii Maple Treeway"]
+        },
+        {
+          "name": "Moon",
+          "title": "Moon Cup",
+          "sub": "Booster Course Pass",
+          "lines": ["Tour Berlin Byways", "DS Peach Gardens", "Merry Mountain", "3DS Rainbow Road"]
+        },
+        {
+          "name": "Fruit",
+          "title": "Fruit Cup",
+          "sub": "Booster Course Pass",
+          "lines": ["Tour Amsterdam Drift", "GBA Riverside Park", "Wii DK Summit", "Yoshi’s Island"]
+        },
+        {
+          "name": "Boomerang",
+          "title": "Boomerang Cup",
+          "sub": "Booster Course Pass",
+          "lines": ["Tour Bangkok Rush", "DS Mario Circuit", "GCN Waluigi Stadium", "Tour Singapore Speedway"]
+        },
+        {
+          "name": "Feather",
+          "title": "Feather Cup",
+          "sub": "Booster Course Pass",
+          "lines": ["Tour Athens Dash", "GCN Daisy Cruiser", "Wii Moonview Highway", "Squeaky Clean Sprint"]
+        },
+        {
+          "name": "Cherry",
+          "title": "Cherry Cup",
+          "sub": "Booster Course Pass",
+          "lines": ["Tour Los Angeles Laps", "GBA Sunset Wilds", "Wii Koopa Cape", "Tour Vancouver Velocity"]
+        },
+        {
+          "name": "Acorn",
+          "title": "Acorn Cup",
+          "sub": "Booster Course Pass",
+          "lines": ["Tour Rome Avanti", "GCN DK Mountain", "Wii Daisy Circuit", "Piranha Plant Cove"]
+        },
+        {
+          "name": "Spiny",
+          "title": "Spiny Cup",
+          "sub": "Booster Course Pass",
+          "lines": ["Tour Madrid Drive", "3DS Rosalina’s Ice World", "SNES Bowser Castle 3", "Wii Rainbow Road"]
+        }
+      ],
+      "mark": "Finished",
+      "done": "Every cup finished",
+      "totals": [["cups left", 1]]
+    },
+    {
+      "tab": "Track map",
+      "kind": "lens",
+      "tiles": [["Course map", [151, 118, 938, 922], [1395, 384, 490, 458]]]
+    },
+    {
+      "tab": "Driving",
+      "kind": "cards",
+      "columns": [
+        [
+          {
+            "title": "Drift boosts",
+            "lines": [
+              ["Mini-Turbo", "Blue sparks"],
+              ["Super Mini-Turbo", "Orange sparks"],
+              ["Ultra Mini-Turbo", "Purple sparks"]
+            ],
+            "side": 260
+          },
+          {
+            "title": "Coins",
+            "lines": ["Each one raises your top speed.", "Ten is the most you can carry.", "A hit costs three."]
+          }
+        ],
+        [
+          {
+            "title": "Rocket Start",
+            "lines": ["Hold the accelerator as 2 appears.", "Too early and the engine stalls."]
+          },
+          {
+            "title": "Item defence",
+            "lines": [
+              "Hold L to trail an item behind you.",
+              "It blocks one shell or banana.",
+              "A Super Horn stops a Spiny Shell."
+            ]
+          },
+          {"title": "Slipstream", "lines": ["Follow a rival closely for a short boost."]}
+        ]
+      ]
+    }
+  ]
+}

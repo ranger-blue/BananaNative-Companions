@@ -1,0 +1,52 @@
+{
+  "name": "Hades II",
+  "switch_title": "0100A00019DE0000",
+  "theme": {
+    "paper": "#10111d",
+    "card": "#1c2033",
+    "ink": "#f3ead3",
+    "soft": "#a99f8d",
+    "line": "#3b4260",
+    "accent": "#7fe3ad",
+    "on_accent": "#0c1a17",
+    "mark": "#e2b65c",
+    "on_mark": "#1c1405",
+    "decor": ["moon", "#26344e", "#1b2135"],
+    "corners": "square"
+  },
+  "pages": [
+    {
+      "tab": "Tonight",
+      "kind": "checklist",
+      "columns": 2,
+      "heads": ["Underworld", "Surface"],
+      "rows": [
+        ["Erebus", "Hecate", 1, 1],
+        ["Oceanus", "Scylla and the Sirens", 1, 1],
+        ["Fields of Mourning", "Infernal Cerberus", 1, 1],
+        ["Tartarus", "Chronos", 1, 1],
+        ["City of Ephyra", "Polyphemus", 1, 1],
+        ["Rift of Thessaly", "Eris", 1, 1],
+        ["Mount Olympus", "Prometheus", 1, 1],
+        ["Summit", "Typhon", 1, 1]
+      ]
+    },
+    {
+      "tab": "Boons this run",
+      "kind": "checklist",
+      "columns": 2,
+      "rows": [
+        ["Aphrodite", "Weak foes deal 30% less", 1, 1, "Weak"],
+        ["Apollo", "Dazed foes can miss", 1, 1, "Daze"],
+        ["Ares", "", 1, 1, "Wounds"],
+        ["Demeter", "", 1, 1, "Freeze"],
+        ["Hephaestus", "", 1, 1, "Vent"],
+        ["Hera", "Hitched foes share damage", 1, 1, "Hitch"],
+        ["Hermes", "Speed and dodging", 1, 1, ""],
+        ["Hestia", "", 1, 1, "Scorch"],
+        ["Poseidon", "", 1, 1, "Slip"],
+        ["Zeus", "", 1, 1, "Blitz"]
+      ]
+    }
+  ]
+}

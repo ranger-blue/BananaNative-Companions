@@ -1,0 +1,98 @@
+[
+  {
+    "title_id": "0400000000010000",
+    "name": "Super Mario Odyssey",
+    "path": "packages/0400000000010000",
+    "portable": true,
+    "switch_title": "0100000000010000",
+    "native_build": "DFC5BB2D13BDDAB19E37F703DC40DFF8",
+    "switch_native_build": "B424BE150A8E7D78701CBE7A439D9EBF"
+  },
+  {
+    "title_id": "040015100B514001",
+    "name": "Super Mario Bros. Wonder",
+    "path": "packages/040015100B514001",
+    "native_build": "EC47E6F8846D2A7B6892E2682845C725",
+    "switch_native_build": "FF773E90972D544EB79406EAA65396D5",
+    "portable": true,
+    "switch_title": "010015100B514000"
+  },
+  {
+    "title_id": "0400152000022000",
+    "name": "Mario Kart 8 Deluxe",
+    "path": "packages/0400152000022000",
+    "portable": true,
+    "switch_title": "0100152000022000",
+    "switch_native_build": "158C0C7399AABD7BF83795C2EF3484C7"
+  },
+  {
+    "title_id": "0400380020056000",
+    "name": "Splatoon Raiders",
+    "path": "packages/0400380020056000",
+    "portable": false,
+    "native_build": "663C2E087A083F05307F229DFC4042D5"
+  },
+  {
+    "title_id": "0400453019AA8001",
+    "name": "Xenoblade Chronicles X",
+    "path": "packages/0400453019AA8001",
+    "portable": true,
+    "switch_title": "0100453019AA8000"
+  },
+  {
+    "title_id": "04004D300C5AE001",
+    "name": "Forgotten Land",
+    "path": "packages/04004D300C5AE001",
+    "portable": true,
+    "switch_title": "01004D300C5AE000"
+  },
+  {
+    "title_id": "04006F8002326000",
+    "name": "New Horizons",
+    "path": "packages/04006F8002326000",
+    "portable": true,
+    "switch_title": "01006F8002326000"
+  },
+  {
+    "title_id": "040074A01BF12000",
+    "name": "Donkey Kong Bananza",
+    "path": "packages/040074A01BF12000",
+    "portable": false,
+    "native_build": "E25C90C1C136638885659FD55BF8A03B"
+  },
+  {
+    "title_id": "040074F013262001",
+    "name": "Xenoblade Chronicles 3",
+    "path": "packages/040074F013262001",
+    "portable": true,
+    "switch_title": "010074F013262000"
+  },
+  {
+    "title_id": "0400A00019DE0000",
+    "name": "Hades II",
+    "path": "packages/0400A00019DE0000",
+    "portable": true,
+    "switch_title": "0100A00019DE0000"
+  },
+  {
+    "title_id": "0400A3A01EE4C000",
+    "name": "Pokémon Pokopia",
+    "path": "packages/0400A3A01EE4C000",
+    "portable": false,
+    "native_build": "24B7F2793553D9D274609FDD0DB4B90F"
+  },
+  {
+    "title_id": "0400C3F00006E000",
+    "name": "Mario Kart World",
+    "path": "packages/0400C3F00006E000",
+    "portable": true,
+    "native_build": "F5D2AABBE31E639E38132F8D23AA5E3D"
+  },
+  {
+    "title_id": "0400F2C0115B6001",
+    "name": "Tears of the Kingdom",
+    "path": "packages/0400F2C0115B6001",
+    "portable": true,
+    "switch_title": "0100F2C0115B6000"
+  }
+]

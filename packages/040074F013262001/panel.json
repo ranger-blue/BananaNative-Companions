@@ -1,0 +1,77 @@
+{
+  "name": "Xenoblade Chronicles 3",
+  "switch_title": "010074F013262000",
+  "theme": {
+    "paper": "#0e1626",
+    "card": "#1b2740",
+    "ink": "#f2f5fb",
+    "soft": "#9fb0cc",
+    "line": "#33456a",
+    "accent": "#4fb0f2",
+    "on_accent": "#06121f",
+    "mark": "#f1585c",
+    "on_mark": "#ffffff",
+    "decor": ["rings", "#1d3f66", "#5a2330"]
+  },
+  "pages": [
+    {
+      "tab": "Combos",
+      "kind": "cards",
+      "columns": [
+        [
+          {
+            "title": "For drops",
+            "chain": ["Break", "Topple", "Daze", "Burst"],
+            "lines": ["Burst makes the enemy drop items and ends its rage."]
+          },
+          {
+            "title": "For damage",
+            "chain": ["Break", "Topple", "Launch", "Smash"],
+            "lines": ["Smash deals the most damage of the two."]
+          },
+          {
+            "title": "Keep it going",
+            "lines": ["Each step has to land before the last one wears off.", "Without Break nothing can be toppled."]
+          }
+        ]
+      ]
+    },
+    {
+      "tab": "Chain Attack",
+      "kind": "cards",
+      "columns": [
+        [
+          {
+            "title": "TP and members back",
+            "lines": [
+              ["100 to 149, Cool", "1 returns"],
+              ["150 to 199, Bravo", "2 return"],
+              ["200 or more, Amazing", "3 return"]
+            ],
+            "side": 160
+          },
+          {
+            "title": "Order bonus",
+            "lines": ["+10 TP when the member’s role", "matches the slot you play it in."]
+          }
+        ],
+        [
+          {
+            "title": "What each role does",
+            "lines": [
+              ["Attacker first", "Bonus TP"],
+              ["Healer", "Holds TP at 99%"],
+              ["Defender last", "Best TP returns"]
+            ],
+            "side": 270
+          },
+          {
+            "title": "Ouroboros pairs",
+            "lines": [["Noah", "Mio"], ["Eunie", "Taion"], ["Lanz", "Sena"]],
+            "side": 200
+          }
+        ]
+      ]
+    }
+  ]
+}

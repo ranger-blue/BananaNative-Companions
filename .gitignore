@@ -1,0 +1,5 @@
+__pycache__/
+*.dsmod.zip
+*.so
+/dist/
+.DS_Store

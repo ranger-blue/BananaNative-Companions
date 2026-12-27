@@ -1,0 +1,128 @@
+{
+  "name": "Super Mario Odyssey",
+  "version": "2.1.0",
+  "switch_title": "0100000000010000",
+  "theme": {
+    "paper": "#f4e7cd",
+    "card": "#fffaf0",
+    "ink": "#27304a",
+    "soft": "#7a6a58",
+    "line": "#dbc7a4",
+    "accent": "#d8293a",
+    "on_accent": "#ffffff",
+    "mark": "#f0a51c",
+    "on_mark": "#27304a",
+    "decor": ["postmark", "#e8d2ac", "#ead6b4"],
+    "value": "#d8293a",
+    "on_paper": "#27304a"
+  },
+  "pages": [
+    {
+      "tab": "Kingdoms",
+      "kind": "checklist",
+      "columns": 2,
+      "unit": "Moons left to power the Odyssey",
+      "done": "The Odyssey is ready for the Moon",
+      "rows": [
+        ["Cap Kingdom", "50 regional coins", 1, 0],
+        ["Cascade Kingdom", "50 regional coins", 1, 5, "5 Moons"],
+        ["Sand Kingdom", "100 regional coins", 1, 16, "16 Moons"],
+        ["Lake Kingdom", "50 regional coins", 1, 8, "8 Moons"],
+        ["Wooded Kingdom", "100 regional coins", 1, 16, "16 Moons"],
+        ["Cloud Kingdom", "No regional coins", 1, 0],
+        ["Lost Kingdom", "50 regional coins", 1, 10, "10 Moons"],
+        ["Metro Kingdom", "100 regional coins", 1, 20, "20 Moons"],
+        ["Snow Kingdom", "50 regional coins", 1, 10, "10 Moons"],
+        ["Seaside Kingdom", "100 regional coins", 1, 10, "10 Moons"],
+        ["Luncheon Kingdom", "100 regional coins", 1, 18, "18 Moons"],
+        ["Ruined Kingdom", "No regional coins", 1, 3, "3 Moons"],
+        ["Bowser’s Kingdom", "100 regional coins", 1, 8, "8 Moons"],
+        ["Moon Kingdom", "50 regional coins", 1, 0],
+        ["Mushroom Kingdom", "100 regional coins", 1, 0]
+      ]
+    },
+    {
+      "tab": "Moves",
+      "kind": "cards",
+      "columns": [
+        [
+          {
+            "title": "Going high",
+            "lines": [
+              ["Backward somersault", "ZL, then B"],
+              ["Side flip", "Turn back, B"],
+              ["Triple jump", "B, B, B"],
+              ["Ground-pound jump", "ZL in air, B"]
+            ],
+            "side": 230
+          },
+          {
+            "title": "Going far",
+            "lines": [
+              ["Long jump", "Run, ZL + B"],
+              ["Dive", "ZL in air, Y"],
+              ["Cap bounce", "Hold Y, land on it"],
+              ["Roll", "ZL, then Y"]
+            ],
+            "side": 270
+          }
+        ],
+        [
+          {
+            "title": "Longest leap",
+            "chain": ["Jump", "Throw", "Dive"],
+            "lines": [
+              "Hold Y so Cappy stays ahead of you.",
+              "Dive into Cappy to bounce off,",
+              "then throw and dive once more."
+            ]
+          },
+          {
+            "title": "On a wall",
+            "lines": [["Wall jump", "B while sliding"], ["Grab a ledge", "Push toward it"], ["Climb faster", "Shake"]],
+            "side": 250
+          }
+        ]
+      ]
+    },
+    {
+      "tab": "Moon hunt",
+      "kind": "cards",
+      "columns": [
+        [
+          {
+            "title": "In most kingdoms",
+            "lines": [
+              ["Crazy Cap store", "100 coins"],
+              ["Captain Toad", "Hidden away"],
+              ["Music notes", "Beat the timer"],
+              ["Seeds in pots", "Come back later"],
+              ["Glowing ground", "Ground pound"]
+            ],
+            "side": 260
+          },
+          {
+            "title": "After the story",
+            "lines": [["Moon Rocks", "Add new Moons"], ["Princess Peach", "On her travels"]],
+            "side": 260
+          }
+        ],
+        [
+          {
+            "title": "Ask for a hint",
+            "lines": [["Talkatoo", "Names 3 Moons"], ["Hint Toad", "50 coins"]],
+            "side": 260
+          },
+          {
+            "title": "Reading the list",
+            "lines": [
+              "Open the map and turn to the Moon list.",
+              "Names of missing Moons are clues.",
+              "Numbers follow the kingdom’s own order."
+            ]
+          }
+        ]
+      ]
+    }
+  ]
+}

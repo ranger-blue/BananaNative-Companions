@@ -1,0 +1,98 @@
+{
+  "name": "Xenoblade Chronicles X",
+  "switch_title": "0100453019AA8000",
+  "theme": {
+    "paper": "#071118",
+    "card": "#10232e",
+    "ink": "#e6f6fb",
+    "soft": "#86a9b7",
+    "line": "#24485a",
+    "accent": "#39c8e6",
+    "on_accent": "#04161d",
+    "mark": "#ff9b3d",
+    "on_mark": "#1b0d00",
+    "decor": ["grid", "#0d1c25", "#39c8e6"],
+    "corners": "square"
+  },
+  "pages": [
+    {
+      "tab": "FrontierNav",
+      "kind": "cards",
+      "columns": [
+        [
+          {
+            "title": "Which probe goes where",
+            "lines": [
+              ["Mining", "Miranium"],
+              ["Research", "Funds per sight"],
+              ["Storage", "Miranium limit"],
+              ["Booster", "Lifts neighbours"],
+              ["Duplicator", "Copies neighbours"],
+              ["Basic", "Cannot chain"]
+            ],
+            "side": 270
+          },
+          {
+            "title": "Battle probes",
+            "lines": [
+              "Fuel Recovery, Melee Attack,",
+              "Ranged Attack, EZ Debuff and",
+              "Attribute Resistance help in their area."
+            ]
+          }
+        ],
+        [
+          {
+            "title": "Chains of one type and level",
+            "lines": [["3 linked sites", "+30%"], ["5 linked sites", "+50%"], ["8 linked sites", "+80%"]]
+          },
+          {
+            "title": "Payout every 30 minutes",
+            "lines": [
+              ["Oblivia", "5 min"],
+              ["Primordia", "10 min"],
+              ["Cauldros, funds", "15 min"],
+              ["Noctilum", "20 min"],
+              ["Sylvalum", "25 min"],
+              ["Miranium, funds", "30 min"]
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "tab": "Overdrive",
+      "kind": "cards",
+      "columns": [
+        [
+          {
+            "title": "Start it",
+            "lines": ["Opens after Chapter 5.", "Costs 3,000 TP.", "Use Arts before the timer runs out."]
+          },
+          {
+            "title": "Raise the count",
+            "chain": ["Green", "Any Art"],
+            "lines": ["A green Art doubles the count", "you gain from the next one.", "The count stops at 100."]
+          }
+        ],
+        [
+          {
+            "title": "Art colours",
+            "lines": [
+              ["Orange", "Melee"],
+              ["Yellow", "Ranged"],
+              ["Purple", "Debuff"],
+              ["Green", "Support"],
+              ["Blue", "Aura"]
+            ]
+          },
+          {
+            "title": "More from a pair",
+            "lines": [["Purple, then any", "Parts +50%"], ["Blue", "Adds time"]],
+            "side": 210
+          }
+        ]
+      ]
+    }
+  ]
+}

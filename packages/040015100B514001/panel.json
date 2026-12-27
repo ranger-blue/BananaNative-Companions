@@ -1,0 +1,72 @@
+{
+  "version":"1.3.1",
+  "name": "Super Mario Bros. Wonder",
+  "switch_title": "010015100B514000",
+  "switch_2_only": ["All Flower Power"],
+  "theme": {
+    "paper": "#86d3ee",
+    "card": "#fffbed",
+    "ink": "#173757",
+    "soft": "#4f6d86",
+    "line": "#bfe3e6",
+    "accent": "#ffd548",
+    "on_accent": "#173757",
+    "mark": "#e2508f",
+    "on_mark": "#ffffff",
+    "decor": ["flowers", "#f59ac0", "#ffe27a"],
+    "value": "#c93478",
+    "on_paper": "#173757"
+  },
+  "pages": [
+    {
+      "tab": "Action",
+      "kind": "checklist",
+      "unit": "action badges left",
+      "done": "All action badges found",
+      "rows": [
+        ["Parachute Cap", "Glide down  /  Pipe-Rock Plateau Badge House", 1, 1],
+        ["Wall-Climb Jump", "Climb once before a wall jump  /  Badge Challenge, Pipe-Rock Plateau", 1, 1],
+        ["Dolphin Kick", "Dash through water  /  Badge Challenge, Petal Isles", 1, 1],
+        ["Crouching High Jump", "Crouch to charge a jump  /  Badge Challenge, Shining Falls", 1, 1],
+        ["Floating High Jump", "Higher, slower jumps  /  Badge Challenge, Fluff-Puff Peaks", 1, 1],
+        ["Grappling Vine", "Pull yourself to a wall  /  Badge Challenge, Fungi Mines", 1, 1],
+        ["Boosting Spin Jump", "Spin upward in the air  /  Badge Challenge, Petal Isles", 1, 1],
+        ["Timed High Jump", "Jump again as you land  /  Poplin Shop, Sunbaked Desert", 1, 1],
+        ["Fast Dash", "Run faster  /  Hidden Poplin Shop, Sunbaked Desert", 1, 1]
+      ]
+    },
+    {
+      "tab": "Boost",
+      "kind": "checklist",
+      "columns": 2,
+      "unit": "boost badges left",
+      "done": "All boost badges found",
+      "rows": [
+        ["Coin Reward", "Pipe-Rock Plateau shop", 1, 1],
+        ["Add ! Blocks", "First Petal Isles shop", 1, 1],
+        ["Auto Super Mushroom", "Wiggler Race Mountaineering!", 1, 1],
+        ["Rhythm Jump", "Ninji Jump Party", 1, 1],
+        ["Safety Bounce", "Second Petal Isles shop", 1, 1],
+        ["Sensor", "Fix the Fungi Mines bridge", 1, 1],
+        ["Coin Magnet", "Deep Magma Bog shop", 1, 1],
+        ["All Elephant Power", "Shops after the final battle", 1, 1],
+        ["All Fire Power", "Shops after the final battle", 1, 1],
+        ["All Bubble Power", "Shops after the final battle", 1, 1],
+        ["All Drill Power", "Shops after the final battle", 1, 1],
+        ["All Flower Power", "Ludwig’s Showdown!", 1, 1]
+      ]
+    },
+    {
+      "tab": "Expert",
+      "kind": "checklist",
+      "unit": "expert badges left",
+      "done": "All expert badges found",
+      "rows": [
+        ["Jet Run", "You never stop running  /  Badge Challenge, Pipe-Rock Plateau", 1, 1],
+        ["Spring Feet", "You never stop bouncing  /  Badge Challenge, Fluff-Puff Peaks", 1, 1],
+        ["Invisibility", "Nobody sees you, you included  /  Badge Challenge, Sunbaked Desert", 1, 1],
+        ["Sound Off?", "After The Final-Final Test Badge Marathon", 1, 1]
+      ]
+    }
+  ]
+}

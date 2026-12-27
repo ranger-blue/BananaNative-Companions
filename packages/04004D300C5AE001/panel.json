@@ -1,0 +1,175 @@
+{
+  "name": "Forgotten Land",
+  "switch_title": "01004D300C5AE000",
+  "theme": {
+    "paper": "#8ed6ef",
+    "card": "#ffffff",
+    "ink": "#4b2d55",
+    "soft": "#85708c",
+    "line": "#f3cfdd",
+    "accent": "#ff86b0",
+    "on_accent": "#ffffff",
+    "mark": "#ffc531",
+    "on_mark": "#4b2d55",
+    "decor": ["clouds", "#dff3fb", "#b9e8f7"],
+    "value": "#d43f78",
+    "on_paper": "#4b2d55"
+  },
+  "pages": [
+    {
+      "tab": "Copy ability evolutions",
+      "kind": "picker",
+      "columns": 4,
+      "height": 78,
+      "items": [
+        {
+          "name": "Chain Bomb",
+          "sub": "Evolves from Bomb",
+          "lines": ["Blueprint: Fast-Flowing Waterworks", "500 Star Coins", "2 Rare Stones"],
+          "cost": [500, 2]
+        },
+        {
+          "name": "Homing Bomb",
+          "sub": "Evolves from Chain Bomb",
+          "lines": ["Blueprint: An Unexpected Beast King", "800 Star Coins", "3 Rare Stones"],
+          "cost": [800, 3]
+        },
+        {
+          "name": "Volcano Fire",
+          "sub": "Evolves from Fire",
+          "lines": ["Blueprint: Waddle Dee’s Weapons Shop", "500 Star Coins", "2 Rare Stones"],
+          "cost": [500, 2]
+        },
+        {
+          "name": "Dragon Fire",
+          "sub": "Evolves from Volcano Fire",
+          "lines": ["Blueprint: Windy, Freezing Seas", "800 Star Coins", "3 Rare Stones"],
+          "cost": [800, 3]
+        },
+        {
+          "name": "Frosty Ice",
+          "sub": "Evolves from Ice",
+          "lines": ["Blueprint: The Battle of Blizzard Bridge", "500 Star Coins", "2 Rare Stones"],
+          "cost": [500, 2]
+        },
+        {
+          "name": "Blizzard Ice",
+          "sub": "Evolves from Frosty Ice",
+          "lines": ["Blueprint: Collector in the Sleepless Valley", "800 Star Coins", "3 Rare Stones"],
+          "cost": [800, 3]
+        },
+        {
+          "name": "Chakram Cutter",
+          "sub": "Evolves from Cutter",
+          "lines": ["Blueprint: Waddle Dee’s Weapons Shop", "500 Star Coins", "2 Rare Stones"],
+          "cost": [500, 2]
+        },
+        {
+          "name": "Buzz-Saw Cutter",
+          "sub": "Evolves from Chakram Cutter",
+          "lines": ["Blueprint: Searching the Oasis", "800 Star Coins", "3 Rare Stones"],
+          "cost": [800, 3]
+        },
+        {
+          "name": "Pencil Drill",
+          "sub": "Evolves from Drill",
+          "lines": ["Blueprint: Danger under the Big Top", "500 Star Coins", "2 Rare Stones"],
+          "cost": [500, 2]
+        },
+        {
+          "name": "Twin Drill",
+          "sub": "Evolves from Pencil Drill",
+          "lines": ["Blueprint: Moonlight Canyon", "800 Star Coins", "3 Rare Stones"],
+          "cost": [800, 3]
+        },
+        {
+          "name": "Clutter Needle",
+          "sub": "Evolves from Needle",
+          "lines": ["Blueprint: Scale the Cement Summit", "500 Star Coins", "2 Rare Stones"],
+          "cost": [500, 2]
+        },
+        {
+          "name": "Crystal Needle",
+          "sub": "Evolves from Clutter Needle",
+          "lines": ["Blueprint: The Wastes Where Life Began", "800 Star Coins", "3 Rare Stones"],
+          "cost": [800, 3]
+        },
+        {
+          "name": "Noble Ranger",
+          "sub": "Evolves from Ranger",
+          "lines": ["Blueprint: The Tropical Terror", "500 Star Coins", "2 Rare Stones"],
+          "cost": [500, 2]
+        },
+        {
+          "name": "Space Ranger",
+          "sub": "Evolves from Noble Ranger",
+          "lines": ["Blueprint: Conquer the Inferno Road", "800 Star Coins", "3 Rare Stones"],
+          "cost": [800, 3]
+        },
+        {
+          "name": "Fleur Tornado",
+          "sub": "Evolves from Tornado",
+          "lines": ["Blueprint: The Wondaria Dream Parade", "500 Star Coins", "2 Rare Stones"],
+          "cost": [500, 2]
+        },
+        {
+          "name": "Storm Tornado",
+          "sub": "Evolves from Fleur Tornado",
+          "lines": ["Blueprint: Gathering of the Beast Council", "800 Star Coins", "3 Rare Stones"],
+          "cost": [800, 3]
+        },
+        {
+          "name": "Toy Hammer",
+          "sub": "Evolves from Hammer",
+          "lines": ["Blueprint: Welcome to Wondaria", "500 Star Coins", "2 Rare Stones"],
+          "cost": [500, 2]
+        },
+        {
+          "name": "Wild Hammer",
+          "sub": "Evolves from Toy Hammer",
+          "lines": ["Blueprint: Alivel Mall (Staff Side)", "800 Star Coins", "3 Rare Stones"],
+          "cost": [800, 3]
+        },
+        {
+          "name": "Masked Hammer",
+          "sub": "Evolves from Wild Hammer",
+          "lines": ["Blueprint: Waddle Dee Town, after the story", "1,200 Star Coins", "5 Rare Stones"],
+          "cost": [1200, 5]
+        },
+        {
+          "name": "Time Crash",
+          "sub": "Evolves from Crash",
+          "lines": ["Blueprint: Invasion at the House of Horrors", "1,200 Star Coins", "3 Rare Stones"],
+          "cost": [1200, 3]
+        },
+        {
+          "name": "Gigant Sword",
+          "sub": "Evolves from Sword",
+          "lines": ["Blueprint: Circuit Speedway", "500 Star Coins", "2 Rare Stones"],
+          "cost": [500, 2]
+        },
+        {
+          "name": "Meta Knight Sword",
+          "sub": "Evolves from Gigant Sword",
+          "lines": ["Blueprint: Meta Knight Cup", "1,200 Star Coins", "3 Rare Stones"],
+          "cost": [1200, 3]
+        },
+        {
+          "name": "Morpho Knight Sword",
+          "sub": "Evolves from Meta Knight Sword",
+          "lines": ["Blueprint: Forgo Land", "1,500 Star Coins", "5 Rare Stones"],
+          "cost": [1500, 5]
+        },
+        {
+          "name": "Deep Sleep",
+          "sub": "Evolves from Sleep",
+          "lines": ["Blueprint: Burning, Churning Power Plant", "1,200 Star Coins", "3 Rare Stones"],
+          "cost": [1200, 3]
+        }
+      ],
+      "mark": "Evolved",
+      "done": "Every ability evolved",
+      "totals": [["Star Coins to go", 0], ["Rare Stones to go", 0]]
+    }
+  ]
+}
